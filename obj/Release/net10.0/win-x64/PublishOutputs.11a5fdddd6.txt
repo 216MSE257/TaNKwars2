@@ -1,0 +1,2 @@
+C:\Users\PC5\TANKwars2\bin\Release\net10.0\win-x64\publish\TANKwars2.pdb
+C:\Users\PC5\TANKwars2\bin\Release\net10.0\win-x64\publish\TANKwars2.exe

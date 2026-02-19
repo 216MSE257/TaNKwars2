@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "1+QiGabSg1M=",
+  "dgSpecHash": "b9ax3YuH7lY=",
   "success": true,
   "projectFilePath": "C:\\Users\\PC5\\TANKwars2\\TANKwars2.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\PC5\\.nuget\\packages\\clowd.squirrel\\2.11.1\\clowd.squirrel.2.11.1.nupkg.sha512",
     "C:\\Users\\PC5\\.nuget\\packages\\deltacompressiondotnet\\1.1.0\\deltacompressiondotnet.1.1.0.nupkg.sha512",
+    "C:\\Users\\PC5\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.3\\microsoft.net.illink.tasks.10.0.3.nupkg.sha512",
     "C:\\Users\\PC5\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
     "C:\\Users\\PC5\\.nuget\\packages\\mono.cecil\\0.11.2\\mono.cecil.0.11.2.nupkg.sha512",
     "C:\\Users\\PC5\\.nuget\\packages\\netstandard.library\\1.6.1\\netstandard.library.1.6.1.nupkg.sha512",
@@ -13,7 +14,10 @@
     "C:\\Users\\PC5\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512",
     "C:\\Users\\PC5\\.nuget\\packages\\sharpcompress\\0.17.1\\sharpcompress.0.17.1.nupkg.sha512",
     "C:\\Users\\PC5\\.nuget\\packages\\squirrel.windows\\2.0.1\\squirrel.windows.2.0.1.nupkg.sha512",
-    "C:\\Users\\PC5\\.nuget\\packages\\velopack\\0.0.1298\\velopack.0.0.1298.nupkg.sha512"
+    "C:\\Users\\PC5\\.nuget\\packages\\velopack\\0.0.1298\\velopack.0.0.1298.nupkg.sha512",
+    "C:\\Users\\PC5\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.3\\microsoft.netcore.app.runtime.win-x64.10.0.3.nupkg.sha512",
+    "C:\\Users\\PC5\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.3\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.3.nupkg.sha512",
+    "C:\\Users\\PC5\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.3\\microsoft.aspnetcore.app.runtime.win-x64.10.0.3.nupkg.sha512"
   ],
   "logs": [
     {
@@ -25,7 +29,8 @@
       "filePath": "C:\\Users\\PC5\\TANKwars2\\TANKwars2.csproj",
       "libraryId": "SharpCompress",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/win-x64"
       ]
     },
     {
@@ -37,7 +42,8 @@
       "filePath": "C:\\Users\\PC5\\TANKwars2\\TANKwars2.csproj",
       "libraryId": "SharpCompress",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/win-x64"
       ]
     },
     {
